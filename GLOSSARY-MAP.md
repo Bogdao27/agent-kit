@@ -2,7 +2,7 @@
 
 ## Contexts
 
-<!-- Link each case to its GLOSSARY.md and describe its scope in one sentence. -->
+- [Helper Panel](./cases/helper-panel/GLOSSARY.md) – экранный персонаж, который помогает удерживать внимание и замечать важные события.
 
 ## Relationships
 
